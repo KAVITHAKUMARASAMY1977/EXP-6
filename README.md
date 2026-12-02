@@ -1,6 +1,6 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** |ABINAYA R| **Reg. No.:** |26015565|
+| **Name:** |KAVITHA K| **Reg. No.:** |26018100|
 |---|---|---|---|
 | **Date:** | | **Batch / Section:** | |
 
